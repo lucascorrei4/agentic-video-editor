@@ -1,0 +1,36 @@
+{
+  "name": "agentic-video-editor",
+  "version": "1.0.0",
+  "description": "Local-first JSON-driven video editing pipeline for AI agents: faster-whisper word timestamps, A/B hook variants, -16 LUFS audio, styled ASS captions, and 16:9-to-9:16 split-frame rendering.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "help:vertical": "tsx cli/render-vertical-framed.ts --help"
+  },
+  "keywords": [
+    "video-editing",
+    "ffmpeg",
+    "faster-whisper",
+    "ai-agents",
+    "python",
+    "typescript",
+    "playwright",
+    "youtube-shorts",
+    "reels",
+    "automation"
+  ],
+  "author": "Lucas Correia",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

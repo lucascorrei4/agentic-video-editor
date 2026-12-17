@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+cache/
+raw/
+edited/
+transcripts/
+reports/
+*.mp4
+*.mov
+*.mkv
+*.log
+.DS_Store

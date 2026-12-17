@@ -1,0 +1,99 @@
+{
+  "id": "product-launch-v1",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "audio": {
+    "normalize": true,
+    "shared_normalization": true,
+    "compress": true,
+    "denoise": false,
+    "target_i": -16,
+    "target_tp": -1.5,
+    "target_lra": 11
+  },
+  "captions_style": {
+    "mode": "modern_stacked",
+    "font": "Montserrat Bold",
+    "uppercase": true,
+    "accent": "#F03B42",
+    "margin_v": 220,
+    "fade_ms": 45
+  },
+  "ending": {
+    "hold": 0.4,
+    "fade_out": 0.18
+  },
+  "body": [
+    {
+      "source": "raw/demo-walkthrough.mp4",
+      "start": 4.0,
+      "end": 22.0,
+      "speed": 1.15,
+      "fit": "cover",
+      "cx": 0.5,
+      "cy": 0.5,
+      "captions": [
+        {
+          "start": 4.2,
+          "end": 7.0,
+          "text": "Every edit stays deterministic in JSON",
+          "highlight": ["JSON"]
+        },
+        {
+          "start": 7.2,
+          "end": 10.5,
+          "text": "Shared -16 LUFS audio across every A/B hook"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "name": "hook-speed",
+      "hook": [
+        {
+          "source": "raw/demo-walkthrough.mp4",
+          "start": 0.0,
+          "end": 3.8,
+          "speed": 1.15,
+          "fit": "cover",
+          "cx": 0.5,
+          "cy": 0.5,
+          "captions": [
+            {
+              "start": 0.2,
+              "end": 3.5,
+              "text": "Ship 10 video variants in one command",
+              "highlight": ["10 video variants"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hook-problem",
+      "hook": [
+        {
+          "source": "raw/demo-walkthrough.mp4",
+          "start": 22.5,
+          "end": 26.5,
+          "speed": 1.15,
+          "fit": "cover",
+          "cx": 0.5,
+          "cy": 0.5,
+          "captions": [
+            {
+              "start": 22.7,
+              "end": 26.2,
+              "text": "Stop re-rendering timelines by hand",
+              "highlight": ["by hand"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
