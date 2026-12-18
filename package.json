@@ -21,7 +21,18 @@
     "reels",
     "automation"
   ],
-  "author": "Lucas Correia",
+  "author": {
+    "name": "Lucas Correia",
+    "url": "https://github.com/lucascorrei4"
+  },
+  "homepage": "https://github.com/lucascorrei4/agentic-video-editor#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucascorrei4/agentic-video-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucascorrei4/agentic-video-editor/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   },

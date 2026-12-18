@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "agentic-video-editor"
+message: "If you use this local-first video editing pipeline, please cite this repository using this metadata."
+type: software
+authors:
+  - family-names: Correia
+    given-names: Lucas
+    website: "https://github.com/lucascorrei4"
+repository-code: "https://github.com/lucascorrei4/agentic-video-editor"
+url: "https://github.com/lucascorrei4/agentic-video-editor"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - video-editing
+  - ffmpeg
+  - faster-whisper
+  - ai-agents
+  - python
+  - typescript
+  - youtube-shorts
+  - reels
+  - automation
